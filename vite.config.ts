@@ -12,5 +12,5 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-  base: '/your-repository-name/',
+  base: '/Christmas-Book-exchange-2026.github.io/',
 })
