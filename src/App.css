@@ -1,0 +1,80 @@
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, #a3bdd2 3px, transparent 4px),
+    radial-gradient(circle, #a3bdd2 2px, transparent 3px),
+    radial-gradient(circle, #a3bdd2 1px, transparent 2px);
+  background-size: 220px 220px, 180px 180px, 140px 140px;
+  opacity: 0.6;
+  animation: snowfall 12s linear infinite;
+}
+
+#root {
+  position: relative;
+}
+
+@keyframes snowfall {
+  to {
+    background-position: 220px 440px, -180px 360px, 140px 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
+
+
+.wheel-container {
+  position: relative;
+  width: min(100%, 80vw, 65vh, 700px);
+  margin: 30px auto;
+}
+
+.wheel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 6px solid #d39b30;
+  border-radius: 50%;
+  box-sizing: border-box;
+  transition: transform 4s cubic-bezier(0.15, 0.7, 0.15, 1);
+}
+
+.wheel-name {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+}
+
+.pointer {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  z-index: 1;
+  transform: translateX(-50%);
+  color: #d39b30;
+  font-size: 32px;
+}
+
+dialog {
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+.spin-button {
+  background: blue;
+  font-size: 20px;
+  color: white;
+  padding: 12px 24px;
+}
