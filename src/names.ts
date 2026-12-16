@@ -7,12 +7,12 @@ export default [
   'Jen',
 
   // Grandparents
-  'Mary Ellen',
-  'Carlos',
+  'Papa',
+  "G'ma",
 
   // Rolands
   'Roland',
-  'Debbie G',
+  'Julie',
   'Hannah',
   'Hailey',
   'Michael',
@@ -23,16 +23,19 @@ export default [
   'Brooklyn',
 
   // Sydney
-  'Sydney',
-  'Colton',
+  'Sydney/Colton',
   'Cooper',
   'Bentley',
 
   // Debbie Family
-  'Debbie S.',
+  'Debbie',
+  'Eric',
 
   // Jessica
   'Jessica',
+  'Eloise',
+  'Addi',
+
 
   // Bryn
   'Bryn',
@@ -40,6 +43,8 @@ export default [
 
   // Amanda
   'Amanda',
+  'Ian',
+  'Shawn',
 
   // Mark
   'Mark',
